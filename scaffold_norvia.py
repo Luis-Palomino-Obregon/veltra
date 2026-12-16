@@ -1,4 +1,4 @@
-"""Norvia · Fase 2 · Proyecto dbt sobre los indicadores de OWID.
+"""Veltra · Fase 2 · Proyecto dbt sobre los indicadores de OWID.
 
 Convierte los 6 CSV en una sola semilla larga (pais, codigo, anio, indicador, valor) y crea
 el proyecto dbt con staging, marts y tests.
@@ -44,28 +44,28 @@ print(f"semilla unica: {n} filas -> seeds/indicadores.csv")
 (BASE / "models" / "staging").mkdir(parents=True, exist_ok=True)
 (BASE / "models" / "marts").mkdir(parents=True, exist_ok=True)
 
-(BASE / "dbt_project.yml").write_text("""name: norvia
+(BASE / "dbt_project.yml").write_text("""name: veltra
 version: '1.0.0'
 config-version: 2
-profile: norvia
+profile: veltra
 model-paths: ["models"]
 seed-paths: ["seeds"]
 target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 models:
-  norvia:
+  veltra:
     staging:
       +materialized: view
     marts:
       +materialized: table
 """, encoding="utf-8")
 
-(BASE / "profiles.yml").write_text(f"""norvia:
+(BASE / "profiles.yml").write_text(f"""veltra:
   target: dev
   outputs:
     dev:
       type: duckdb
-      path: "{(BASE / 'norvia.duckdb').as_posix()}"
+      path: "{(BASE / 'veltra.duckdb').as_posix()}"
       threads: 2
 """, encoding="utf-8")
 
@@ -173,4 +173,4 @@ group by 1, 2, 3
 having count(*) > 1
 """, encoding="utf-8")
 
-print("proyecto dbt 'norvia' creado: 6 modelos + 2 marts extra + schema.yml + 1 test de negocio")
+print("proyecto dbt 'veltra' creado: 6 modelos + 2 marts extra + schema.yml + 1 test de negocio")

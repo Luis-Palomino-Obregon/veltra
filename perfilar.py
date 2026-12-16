@@ -1,4 +1,4 @@
-"""Fase 1 · Perfila los CSV de OWID que alimentaran Norvia."""
+"""Fase 1 · Perfila los CSV de OWID que alimentaran Veltra."""
 import csv, json, pathlib
 
 D = pathlib.Path("datos")

@@ -1,4 +1,4 @@
-"""Norvia · Fase 3 · Panel estatico desde DuckDB -> panel.html (autocontenido).
+"""Veltra · Fase 3 · Panel estatico desde DuckDB -> panel.html (autocontenido).
 
 Dos bloques: (1) Peru frente al promedio LATAM en el ultimo anio de cada indicador;
 (2) serie 1990-2025 del PIB per capita de Peru vs el promedio LATAM (SVG en linea).
@@ -8,7 +8,7 @@ import pathlib
 import duckdb
 
 BASE = pathlib.Path(__file__).resolve().parent
-c = duckdb.connect(str(BASE / "norvia.duckdb"), read_only=True)
+c = duckdb.connect(str(BASE / "veltra.duckdb"), read_only=True)
 
 peru = c.execute("select indicador, peru, promedio_latam, pct_vs_promedio, n_paises "
                  "from mart_peru_vs_latam order by pct_vs_promedio").fetchall()
@@ -74,7 +74,7 @@ svg = (f"<svg viewBox='0 0 {W} {H}' width='100%' height='{H}'>"
        f"{ejes}</svg>")
 
 html = f"""<!doctype html><html lang="es"><meta charset="utf-8">
-<title>Norvia · Perú frente a Latinoamérica</title>
+<title>Veltra · Perú frente a Latinoamérica</title>
 <style>
  body{{margin:0;padding:26px 30px;background:#0d1117;color:#e6edf3;
       font-family:system-ui,Segoe UI,Roboto,sans-serif}}
@@ -94,7 +94,7 @@ html = f"""<!doctype html><html lang="es"><meta charset="utf-8">
  .leg{{font-size:11.5px;color:#8b949e;margin-top:2px}}
  .foot{{margin-top:20px;color:#6e7681;font-size:11px}}
 </style>
-<h1>Norvia · Perú frente al promedio de Latinoamérica</h1>
+<h1>Veltra · Perú frente al promedio de Latinoamérica</h1>
 <div class="sub">6 indicadores OWID · modelo dbt + DuckDB · 17 países LATAM · datos 1990–2025</div>
 <div class="kpis">
  <div class="kpi"><div class="x">{n_fil:,}</div><div class="l">filas limpias</div></div>
@@ -108,7 +108,7 @@ html = f"""<!doctype html><html lang="es"><meta charset="utf-8">
 <div class="sec">PIB per cápita 1990–2025 · azul = Perú · gris = promedio LATAM</div>
 {svg}
 <div class="leg">La brecha de ingreso se abre desde 2005 y se mantiene pese a la mejora en servicios.</div>
-<div class="foot">Fuente: Our World in Data (OWID) · dbt 1.12.8 · DuckDB · Norvia 16-dic-2026</div>
+<div class="foot">Fuente: Our World in Data (OWID) · dbt 1.12.8 · DuckDB · Veltra 16-dic-2026</div>
 </html>"""
 
 (BASE / "panel.html").write_text(html, encoding="utf-8")

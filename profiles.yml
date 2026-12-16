@@ -1,7 +1,7 @@
-norvia:
+veltra:
   target: dev
   outputs:
     dev:
       type: duckdb
-      path: "C:/Users/clem/Proyectos/norvia/norvia.duckdb"
+      path: "C:/Users/clem/Proyectos/veltra/veltra.duckdb"
       threads: 2

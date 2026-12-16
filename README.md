@@ -1,4 +1,4 @@
-# Norvia
+# Veltra
 
 Análisis reproducible de **indicadores de desarrollo de Latinoamérica** con **dbt + DuckDB**, y una
 pregunta concreta: *¿dónde está Perú frente al promedio de la región y qué indicador explica la
@@ -36,13 +36,13 @@ tests/
 panel.py / panel.html      panel estático autocontenido
 INFORME.md                 hallazgos y 3 recomendaciones
 perfilar.py                perfil de calidad de las fuentes (fase 1)
-scaffold_norvia.py         genera la semilla y todo el proyecto dbt
+scaffold_veltra.py         genera la semilla y todo el proyecto dbt
 ```
 
 ## Cómo correrlo
 
 ```bash
-python scaffold_norvia.py
+python scaffold_veltra.py
 python -m dbt.cli.main build --profiles-dir . --project-dir . --full-refresh
 python panel.py            # escribe panel.html
 ```

@@ -1,4 +1,4 @@
-# Norvia · Fase 3 · Panel, informe y README
+# Veltra · Fase 3 · Panel, informe y README
 
 **16 de diciembre de 2026**
 
@@ -9,7 +9,7 @@
 | `panel.py` → `panel.html` | Panel estático: KPIs, Perú vs LATAM con barras de diferencia y serie 1990–2025 en SVG |
 | `INFORME.md` | Hallazgos + **3 recomendaciones** + limitaciones declaradas |
 | `README.md` | Descripción del repo, cómo correrlo, pruebas, fuente y límites |
-| `capturas/panel_norvia.png` | Captura del panel |
+| `capturas/panel_veltra.png` | Captura del panel |
 
 ## El hallazgo que sostiene el informe
 

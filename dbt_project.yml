@@ -1,13 +1,13 @@
-name: norvia
+name: veltra
 version: '1.0.0'
 config-version: 2
-profile: norvia
+profile: veltra
 model-paths: ["models"]
 seed-paths: ["seeds"]
 target-path: "target"
 clean-targets: ["target", "dbt_packages"]
 models:
-  norvia:
+  veltra:
     staging:
       +materialized: view
     marts:

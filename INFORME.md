@@ -1,4 +1,4 @@
-# Norvia · Perú frente a Latinoamérica
+# Veltra · Perú frente a Latinoamérica
 ### Informe de hallazgos y recomendaciones · 16 de diciembre de 2026
 
 **Datos:** 6 indicadores de Our World in Data (OWID), 238 países con código ISO3, 44 482 filas
