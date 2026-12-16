@@ -1,0 +1,56 @@
+[
+  {
+    "archivo": "gdp-per-capita-worldbank.csv",
+    "filas": 7445,
+    "entidades": 212,
+    "anio_min": 1990,
+    "anio_max": 2025,
+    "con_valor": 7445,
+    "columna_valor": "GDP per capita"
+  },
+  {
+    "archivo": "life-expectancy.csv",
+    "filas": 21565,
+    "entidades": 265,
+    "anio_min": 1543,
+    "anio_max": 2023,
+    "con_valor": 21565,
+    "columna_valor": "Life expectancy"
+  },
+  {
+    "archivo": "population.csv",
+    "filas": 58824,
+    "entidades": 269,
+    "anio_min": 0,
+    "anio_max": 2023,
+    "con_valor": 58824,
+    "columna_valor": "Population"
+  },
+  {
+    "archivo": "share-of-individuals-using-the-internet.csv",
+    "filas": 6659,
+    "entidades": 231,
+    "anio_min": 1990,
+    "anio_max": 2025,
+    "con_valor": 6659,
+    "columna_valor": "Share of the population using the Internet"
+  },
+  {
+    "archivo": "share-of-population-urban.csv",
+    "filas": 21052,
+    "entidades": 277,
+    "anio_min": 1950,
+    "anio_max": 2025,
+    "con_valor": 21052,
+    "columna_valor": "Urban"
+  },
+  {
+    "archivo": "share-of-the-population-with-access-to-electricity.csv",
+    "filas": 7140,
+    "entidades": 229,
+    "anio_min": 1990,
+    "anio_max": 2024,
+    "con_valor": 7140,
+    "columna_valor": "Share of the population with access to electricity"
+  }
+]

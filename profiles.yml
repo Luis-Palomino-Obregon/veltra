@@ -1,0 +1,7 @@
+norvia:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "C:/Users/clem/Proyectos/norvia/norvia.duckdb"
+      threads: 2

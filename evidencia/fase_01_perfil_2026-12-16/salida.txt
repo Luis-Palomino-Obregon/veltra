@@ -1,0 +1,8 @@
+gdp-per-capita-worldbank.csv                     7445 filas   212 entidades  1990-2025  valor=7445
+life-expectancy.csv                             21565 filas   265 entidades  1543-2023  valor=21565
+population.csv                                  58824 filas   269 entidades  0-2023  valor=58824
+share-of-individuals-using-the-internet.csv      6659 filas   231 entidades  1990-2025  valor=6659
+share-of-population-urban.csv                   21052 filas   277 entidades  1950-2025  valor=21052
+share-of-the-population-with-access-to-electri   7140 filas   229 entidades  1990-2024  valor=7140
+
+hojas: 6 · filas totales: 122685

@@ -1,0 +1,7 @@
+norvia.duckdb
+target/
+logs/
+dbt_packages/
+__pycache__/
+.venv/
+*.pyc
