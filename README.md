@@ -1,5 +1,7 @@
 # Veltra
 
+**Panel en vivo:** https://clemyaop.github.io/veltra/
+
 Análisis reproducible de **indicadores de desarrollo de Latinoamérica** con **dbt + DuckDB**, y una
 pregunta concreta: *¿dónde está Perú frente al promedio de la región y qué indicador explica la
 brecha?*
