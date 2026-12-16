@@ -5,3 +5,5 @@ dbt_packages/
 __pycache__/
 .venv/
 *.pyc
+veltra.duckdb
+.user.yml
