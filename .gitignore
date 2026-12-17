@@ -7,3 +7,4 @@ __pycache__/
 *.pyc
 veltra.duckdb
 .user.yml
+scaffold_*.py
