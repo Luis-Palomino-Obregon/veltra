@@ -107,7 +107,7 @@ html = f"""<!doctype html><html lang="es"><meta charset="utf-8">
 {filas}
 <div class="sec">PIB per cápita 1990–2025 · azul = Perú · gris = promedio LATAM</div>
 {svg}
-<div class="leg">La brecha de ingreso se abre desde 2005 y se mantiene pese a la mejora en servicios.</div>
+<div class="leg">La brecha se cerró de −34,7 % (1990) a −18,0 % (2015) y se estancó en −20,8 %.</div>
 <div class="foot">Fuente: Our World in Data (OWID) · dbt 1.12.8 · DuckDB · Veltra 16-dic-2026</div>
 </html>"""
 
