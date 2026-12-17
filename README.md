@@ -38,13 +38,11 @@ tests/
 panel.py / panel.html      panel estático autocontenido
 INFORME.md                 hallazgos y 3 recomendaciones
 perfilar.py                perfil de calidad de las fuentes (fase 1)
-scaffold_veltra.py         genera la semilla y todo el proyecto dbt
 ```
 
 ## Cómo correrlo
 
 ```bash
-python scaffold_veltra.py
 python -m dbt.cli.main build --profiles-dir . --project-dir . --full-refresh
 python panel.py            # escribe panel.html
 ```
