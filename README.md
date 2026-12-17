@@ -49,15 +49,18 @@ python panel.py            # escribe panel.html
 
 Requisitos: `dbt-core`, `dbt-duckdb`, `duckdb`. Corre en CPU, sin servidor y sin coste.
 
-## Pruebas: 14 en verde
+## Pruebas: 7 en verde
 
-- **Genéricas:** `not_null`, `unique`, `accepted_values` en `anio` (1990–2026).
-- **De negocio:** `assert_sin_duplicados_pais_anio_indicador` — si hay duplicados, los `join`
+- **Genéricas (6):** `not_null` en `codigo`, `anio` y `valor`; `accepted_values` en `anio`
+  (1990–2026); `unique` y `not_null` en el indicador del mart.
+- **De negocio (1):** `assert_sin_duplicados_pais_anio_indicador` — si hay duplicados, los `join`
   inflarían los promedios.
 
 ```
 Done. PASS=14 WARN=0 ERROR=0 SKIP=0 TOTAL=14
 ```
+
+*(El 14 del `PASS` es el total de nodos del build: 1 semilla + 6 modelos + 7 pruebas.)*
 
 ## Fuente
 

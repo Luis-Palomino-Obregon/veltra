@@ -101,7 +101,7 @@ html = f"""<!doctype html><html lang="es"><meta charset="utf-8">
  <div class="kpi"><div class="x">{n_pais}</div><div class="l">países con ISO3</div></div>
  <div class="kpi"><div class="x">6</div><div class="l">indicadores</div></div>
  <div class="kpi"><div class="x">17</div><div class="l">países LATAM</div></div>
- <div class="kpi"><div class="x">14/14</div><div class="l">tests dbt en verde</div></div>
+ <div class="kpi"><div class="x">7/7</div><div class="l">tests dbt en verde</div></div>
 </div>
 <div class="hd"><div>indicador</div><div>Perú</div><div>LATAM</div><div></div><div>diferencia</div></div>
 {filas}

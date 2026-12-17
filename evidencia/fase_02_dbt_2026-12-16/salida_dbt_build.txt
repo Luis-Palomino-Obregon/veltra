@@ -1,3 +1,41 @@
-[0m21:41:27  [32mCompleted successfully[0m
-[0m21:41:27  
-[0m21:41:27  Done. PASS=14 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=14
+<frozen runpy>:128: RuntimeWarning: 'dbt.cli.main' found in sys.modules after import of package 'dbt.cli', but prior to execution of 'dbt.cli.main'; this may result in unpredictable behaviour
+[0m01:01:21  Running with dbt=1.12.8
+[0m01:01:21  Registered adapter: duckdb=1.12.0
+[0m01:01:23  Found 6 models, 7 data tests, 1 seed, 530 macros
+[0m01:01:23  
+[0m01:01:23  Concurrency: 2 threads (target='dev')
+[0m01:01:23  
+[0m01:01:27  1 of 14 START seed file main.indicadores ....................................... [RUN]
+[0m01:01:30  1 of 14 OK loaded seed file main.indicadores ................................... [[32mINSERT 122685[0m in 3.51s]
+[0m01:01:30  2 of 14 START sql view model main.stg_indicadores .............................. [RUN]
+[0m01:01:30  2 of 14 OK created sql view model main.stg_indicadores ......................... [[32mOK[0m in 0.12s]
+[0m01:01:30  3 of 14 START test accepted_values_stg_indicadores_anio__1990__1991__1992__1993__1994__1995__1996__1997__1998__1999__2000__2001__2002__2003__2004__2005__2006__2007__2008__2009__2010__2011__2012__2013__2014__2015__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026  [RUN]
+[0m01:01:30  4 of 14 START test not_null_stg_indicadores_anio ............................... [RUN]
+[0m01:01:30  4 of 14 PASS not_null_stg_indicadores_anio ..................................... [[32mPASS[0m in 0.11s]
+[0m01:01:30  5 of 14 START test not_null_stg_indicadores_codigo ............................. [RUN]
+[0m01:01:30  3 of 14 PASS accepted_values_stg_indicadores_anio__1990__1991__1992__1993__1994__1995__1996__1997__1998__1999__2000__2001__2002__2003__2004__2005__2006__2007__2008__2009__2010__2011__2012__2013__2014__2015__2016__2017__2018__2019__2020__2021__2022__2023__2024__2025__2026  [[32mPASS[0m in 0.17s]
+[0m01:01:30  5 of 14 PASS not_null_stg_indicadores_codigo ................................... [[32mPASS[0m in 0.06s]
+[0m01:01:30  6 of 14 START sql table model main.dim_indicador ............................... [RUN]
+[0m01:01:30  7 of 14 START sql table model main.dim_pais .................................... [RUN]
+[0m01:01:31  7 of 14 OK created sql table model main.dim_pais ............................... [[32mOK 238[0m in 0.41s]
+[0m01:01:31  6 of 14 OK created sql table model main.dim_indicador .......................... [[32mOK 6[0m in 0.41s]
+[0m01:01:31  8 of 14 START sql table model main.fct_indicador_pais_anio ..................... [RUN]
+[0m01:01:31  8 of 14 OK created sql table model main.fct_indicador_pais_anio ................ [[32mOK 44482[0m in 0.14s]
+[0m01:01:31  9 of 14 START test assert_sin_duplicados_pais_anio_indicador ................... [RUN]
+[0m01:01:31  10 of 14 START test not_null_fct_indicador_pais_anio_valor ..................... [RUN]
+[0m01:01:31  10 of 14 PASS not_null_fct_indicador_pais_anio_valor ........................... [[32mPASS[0m in 0.08s]
+[0m01:01:31  9 of 14 PASS assert_sin_duplicados_pais_anio_indicador ......................... [[32mPASS[0m in 0.11s]
+[0m01:01:31  11 of 14 START sql table model main.mart_latam_ultimo .......................... [RUN]
+[0m01:01:31  11 of 14 OK created sql table model main.mart_latam_ultimo ..................... [[32mOK 102[0m in 0.11s]
+[0m01:01:31  12 of 14 START sql table model main.mart_peru_vs_latam ......................... [RUN]
+[0m01:01:31  12 of 14 OK created sql table model main.mart_peru_vs_latam .................... [[32mOK 6[0m in 0.09s]
+[0m01:01:31  13 of 14 START test not_null_mart_peru_vs_latam_indicador ...................... [RUN]
+[0m01:01:31  14 of 14 START test unique_mart_peru_vs_latam_indicador ........................ [RUN]
+[0m01:01:31  13 of 14 PASS not_null_mart_peru_vs_latam_indicador ............................ [[32mPASS[0m in 0.09s]
+[0m01:01:32  14 of 14 PASS unique_mart_peru_vs_latam_indicador .............................. [[32mPASS[0m in 0.09s]
+[0m01:01:32  
+[0m01:01:32  Finished running 1 seed, 5 table models, 7 data tests, 1 view model in 0 hours 0 minutes and 8.96 seconds (8.96s).
+[0m01:01:32  
+[0m01:01:32  [32mCompleted successfully[0m
+[0m01:01:32  
+[0m01:01:32  Done. PASS=14 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=14
